@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer & Part Info | Cirtec Medical</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="assets/CirtecLogo.png" alt="Cirtec Medical" class="sidebar-logo">
+      <span class="sidebar-app-name">Customer & Part Info</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#/" class="nav-item" data-page="dashboard">
+        <span class="material-icons-round">dashboard</span>
+        <span class="nav-label">Dashboard</span>
+      </a>
+      <a href="#/materials" class="nav-item" data-page="materials">
+        <span class="material-icons-round">science</span>
+        <span class="nav-label">Materials</span>
+      </a>
+      <a href="#/reports" class="nav-item" data-page="reports">
+        <span class="material-icons-round">assessment</span>
+        <span class="nav-label">Reports</span>
+      </a>
+    </nav>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section-label">Future Additions</div>
+    <nav class="sidebar-nav sidebar-nav-secondary">
+      <a href="#/future" class="nav-item" data-page="future">
+        <span class="material-icons-round">lightbulb</span>
+        <span class="nav-label">Planned Features</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <span class="sidebar-footer-text">Demo — Data as of Jun 9, 2026</span>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="top-bar">
+      <div class="breadcrumb" id="breadcrumb">
+        <a href="#/">Dashboard</a>
+      </div>
+      <div class="top-bar-right">
+        <div class="search-box">
+          <span class="material-icons-round search-icon">search</span>
+          <input type="text" id="globalSearch" placeholder="Search customers, parts, POs...">
+        </div>
+      </div>
+    </header>
+    <div class="content-area" id="contentArea">
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/customer.js"></script>
+  <script src="js/pages/part-detail.js"></script>
+  <script src="js/pages/materials.js"></script>
+  <script src="js/pages/reports.js"></script>
+  <script src="js/pages/future.js"></script>
+</body>
+</html>
